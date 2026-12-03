@@ -33,6 +33,7 @@ BANKS_CZ = (
     ("6600", "Banking Circle S.A., Czech Republic", "", "-"),
     ("6700", "Všeobecná úverová banka a.s., pobočka Praha", "SUBACZPP", "A"),
     ("6800", "Sberbank CZ, a.s. v likvidaci", "VBOECZ2X", "A"),
+    ("7101", "Penta Bank, a. s., pobočka Česká republika", "PNTBCZPP", "-"),
     ("7910", "Deutsche Bank Aktiengesellschaft Filiale Prag, organizační složka", "DEUTCZPX", "A"),
     ("7950", "Raiffeisen stavební spořitelna a.s.", "", "A"),
     ("7960", "ČSOB Stavební spořitelna, a.s.", "", "A"),
